@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Charity: Water</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <img src="placeholder-logo.png" alt="Charity Water Logo" class="logo">
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-section">
+    <div class="content">
+      <h1>Be the Generation That Ends the Water Crisis: Charity Water</h1>
+      <p class="subheadline">
+        Join a global movement of student changemakers fighting for clean water, environmental justice, and real policy impact—100% of what you give goes directly to the cause.
+      </p>
+
+      <div class="cta-heart">Make a Difference Here!</div>
+
+      <div class="paragraphs">
+        <p>
+          For socially conscious college students who want to make a real difference, Charity: Water offers a transparent, impactful way to help bring clean and safe drinking water to people in need around the world.
+        </p>
+        <p>
+          Unlike traditional charities, Charity: Water guarantees that 100% of student donations go directly to water projects, and we show exactly where and how every dollar is spent. Through campus challenges, fundraising tools, and ambassador programs, students become part of a global movement creating measurable change—one drop at a time.
+        </p>
+      </div>
+    </div>
+
+    <!-- Side Ribbon -->
+    <div class="side-ribbon">
+      Changing the World<br>One Donation at a Time
+    </div>
+
+    <!-- Image -->
+    <div class="image-container">
+      <img src="placeholder-image.jpg" alt="Water Collection" class="water-image">
+    </div>
+  </main>
+
+</body>
+</html>
